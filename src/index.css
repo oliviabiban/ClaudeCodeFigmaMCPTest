@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+}
+
+.themes-scroll {
+  scrollbar-color: #757575 #2e2e2e;
+}
+
+.themes-scroll::-webkit-scrollbar {
+  width: 10px;
+}
+
+.themes-scroll::-webkit-scrollbar-track {
+  background: #2e2e2e;
+  border-radius: 8px;
+}
+
+.themes-scroll::-webkit-scrollbar-thumb {
+  background: #757575;
+  border-radius: 7px;
+}
